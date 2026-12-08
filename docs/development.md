@@ -53,5 +53,5 @@ trusted publishing, and creates a GitHub release.
 
 ## License
 
-GPL-3.0-or-later, like [qrbar](https://github.com/aaltatan/qrbar). The bundled IBM Plex
+MIT, see [LICENSE](https://github.com/aaltatan/qrbar-cli/blob/main/LICENSE). The bundled IBM Plex
 Sans Arabic font is under the SIL Open Font License 1.1.

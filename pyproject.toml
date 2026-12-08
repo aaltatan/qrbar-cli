@@ -1,9 +1,9 @@
 [project]
 name = "qrbar-cli"
-version = "0.1.0"
+version = "0.1.1"
 description = "Render barcode and QR code labels (docx, ZPL, PDF) from templates and Excel or JSON data, from the command line."
 readme = "README.md"
-license = "GPL-3.0-or-later"
+license = "MIT"
 license-files = ["LICENSE"]
 authors = [
     { name = "aaltatan", email = "a.altatan@gmail.com" }

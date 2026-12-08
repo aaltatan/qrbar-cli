@@ -640,4 +640,4 @@ LibreOffice or a person at the keyboard, so they are shown as `text` and not run
 
 ## License
 
-GPL-3.0-or-later, like [qrbar](https://github.com/aaltatan/qrbar).
+MIT, see [LICENSE](LICENSE).

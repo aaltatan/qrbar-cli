@@ -4,7 +4,7 @@ site_url: https://aaltatan.github.io/qrbar-cli/
 repo_url: https://github.com/aaltatan/qrbar-cli
 repo_name: aaltatan/qrbar-cli
 edit_uri: edit/main/docs/
-copyright: GPL-3.0-or-later
+copyright: MIT
 
 # docs/demo holds the vhs sources of the GIFs; only the GIFs are published
 exclude_docs: |

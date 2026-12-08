@@ -20,7 +20,7 @@ all pass.
 
 **Goal:** a CLI skeleton with the stack and tooling wired up.
 
-- Real `description`, license (GPL-3.0-or-later), metadata in `pyproject.toml`.
+- Real `description`, license (MIT), metadata in `pyproject.toml`.
 - Dependencies: `qrbar[arabic]` (PyPI), `typer`, `typer-di`, `typer-swissknife`,
   `rich`, `templify-cli`, `schemify-cli`.
 - Dev deps: `pytest`, `ruff`, `mypy`. Ruff and `mypy --strict` config like syriantaxescli.

@@ -18,7 +18,7 @@ Status values: `not started` / `in progress` / `done`.
 
 ## Phase 0 - Project setup
 
-- [x] Metadata, license (GPL-3.0-or-later), description
+- [x] Metadata, license (MIT), description
 - [x] Dependencies (`qrbar[arabic]` from PyPI, typer stack, pyrecords, schemify-cli)
 - [x] Ruff + `mypy --strict` config
 - [x] Entry point `qrbar`, `__main__.py`, `py.typed`
